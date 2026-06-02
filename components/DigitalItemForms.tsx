@@ -7,7 +7,7 @@ export default function DigitalItemForms() {
   const [description, setDescription] = useState("");
 
   const handleSubmit = async (e: any) => {
-    // e.preventDefault();
+    e.preventDefault();
 
     await fetch("/api/digital-items", {
       method: "POST",
