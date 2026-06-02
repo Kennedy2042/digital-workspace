@@ -18,7 +18,7 @@ export default function DigitalItemList() {
 
     setItems(data);
   } catch (error) {
-    console.error(error);
+    // console.error(error);
   }
   };
 
